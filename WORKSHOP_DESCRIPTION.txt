@@ -1,0 +1,18 @@
+If you like the mod, feel free to leave some feedback in the form of a like or a comment!
+I'm also open to new mod suggestions.
+
+Automatically replaces staff when they die.
+
+FEATURES:
+- Fully automatic, no extra objects to build or place
+- Monitors Guards, Armed Guards, Snipers, Cooks, Doctors, and more
+- Spawns exactly one replacement per death next to the Chief
+- Free replacement (the game's mod API cannot deduct hire fees, if you know how to, pls tell me)
+
+REQUIREMENTS:
+- Security research (to hire a Chief)
+- A living Chief on staff
+
+NOTE: Snipers respawn at the Chief, not in watch towers. Dismissed staff may also be replaced. After enabling or updating the mod, dismiss your Chief and hire a new one.
+
+Version 1.7.0

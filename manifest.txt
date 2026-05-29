@@ -1,0 +1,11 @@
+
+Name                 "Auto Staff Replacement"  
+Author               endelegende  
+Description          "If you like the mod, feel free to leave some feedback in the form of a like or a comment!\r\nI'm also open to new mod suggestions.\r\n\r\nAutomatically replaces staff when they die.\r\n\r\nFEATURES:\r\n- Fully automatic, no extra objects to build or place\r\n- Monitors Guards, Armed Guards, Snipers, Cooks, Doctors, and more\r\n- Spawns exactly one replacement per death next to the Chief\r\n- Free replacement (the game's mod API cannot deduct hire fees)\r\n\r\nREQUIREMENTS:\r\n- Security research (to hire a Chief)\r\n- A living Chief on staff\r\n\r\nNOTE: Snipers respawn at the Chief, not in watch towers. Dismissed staff may also be replaced. After enabling or updating the mod, dismiss your Chief and hire a new one.\r\n\r\nVersion 1.7.0"  
+Version              1.7.0  
+Date                 2026-05-29  
+IsTranslation        false  
+UpdateTime           1780013100  
+SteamTags            mod,utility,staff,quality-of-life  
+SteamAuthor          A76561198723178437  
+FileID               F3735119190  

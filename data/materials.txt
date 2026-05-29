@@ -1,0 +1,20 @@
+
+BEGIN Object
+    Name                 Chief
+    Price                -1000
+    Upkeep               -200
+    RenderDepth          2
+    ViewRange            12
+    Toughness            20
+    BlockedBy            Wall
+    BlockedBy            StaticObject
+    BlockedBy            UtilityStation
+    Research             Security
+    Sprite               Chief
+    Properties           Entity
+    Properties           Administrator
+    Properties           Staff
+    Properties           Scripted
+    Equipment            Clipboard
+    ZombieTier           High
+END
